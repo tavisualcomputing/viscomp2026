@@ -24,6 +24,10 @@ Alternatively, in Colab select **File > Open notebook > GitHub** and enter:
 
 `https://github.com/tavisualcomputing/viscomp2026`
 
+### Final Q&A
+
+- [Vision Final Q&A slides (Week 14, PowerPoint)](Exercises/W14/Visual-Computing-HS26-Vision-Final-QA.pptx)
+
 ## Requirements for the Graphics Part
 
 We highly recommend using Visual Studio Code for solving the exercises, though you are free to choose any IDE.
